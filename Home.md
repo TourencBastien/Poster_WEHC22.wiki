@@ -14,6 +14,6 @@ Based on magistracies’ documentation, I compose different cases studies. By va
 1. the main thrust of my thesis is a study of transactions relating to the sale of ecclesiastical property seized by the State (study of prices, characteristics of buyers, classification of property) . From this systematic study of the documentation derive various projects underway, among : funds origin and purchase motives for selected buyers ; seized institutions property formation ; ecclesiastical property sales long-term dynamics for the City of Venice.
 2. the functioning of these different magistracies with the aim of reconstructing how a political decision found an administrative translation; their relationship with various ecclesiastical institutions (Congregations, Patriarchate, Curia). Particular attention is paid to the main magistrates – patricians – who both inspired and directed these institutions and made important acquisitions.
 3. the explanation of the debates that preceded this reform, in order to fully understand the ideas behind its development and implementation. The suppression of ecclesiastical establishments was the legislative translation of intense debates on the influence of the Church, on a European scale. If their presentation is a prerequisite, I approach them from the angle of their reception in Venice, based on three types of documents :
-1. the various essays published by the factions;
-2. the exercises of patrician civil servant students; 
-3. reports and other administrative writings (of the Republic and of Rome).
+* the various essays published by the factions;
+* the exercises of patrician civil servant students; 
+* reports and other administrative writings (of the Republic and of Rome).
