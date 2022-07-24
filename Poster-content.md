@@ -5,7 +5,7 @@ In the Republic of Venice, the handling of a new issue of- ten required the crea
 ## Aim of the reformes
 The aim of the reformers was to reverse the balance of power between Church and State once and for all in favour of the latter. To do this, they had to seize the lands that were owned by the Church and bring it back under its direct authority. Indeed, in his [report](https://github.com/TourencBastien/Poster_WEHC22/wiki/Report-from-June-12th-1766) of June 12th 1767, [Pietro Franceschi](https://github.com/TourencBastien/Poster_WEHC22/wiki/Pietro-Franceschi), the secretary of the Deputazione ad Pias Causas, wrote that :
 
-« The ultimate public object is to prevent the extermination of the Laity, just as the object of the Clergy is to prevent their own »
+« The ultimate public object is to prevent the extermination of the Laity, just as the object of the Clergy is to prevent their own <sup>[1](#ft1)</sup> »
 
 This rebalancing also enabled to reduce the public debt (redemption of the debt through the exchange of land) and to obtain liquidity for investments (profit from sales) as well as infrastructures through the reuse of ecclesiastical monuments (hospitals, schools). These sales coincid- ed with the transformation of the relationship to solidarity and the disqualification of charity in favour of state intervention.
 
@@ -30,3 +30,8 @@ Therefore, the first step is to explain why this reformation took place by under
 # Auctions
 
 Following the establishment of the two aforementioned magistracies, the first decrees obliged the ecclesiasti- cal congregations to communicate the number of members in their establishments and to make an inventory of the property of those concerned. The dispositive set up enabled an inventory to be drown up, sometimes from kitchen equipment to agricultural estates, with surpris- ing continuity. Then the list of goods concerned by the sales was published in the chief town of the territory to which the institution was attached, as well as in Venice. Finally the auction was publicly announced in these same places, and it took place in _Piazza San Marco_.
+
+
+# References
+
+<a name="ft1">1</a>: ASVe, _[Deputazione ad Pias Causas](https://github.com/TourencBastien/Poster_WEHC22/wiki/Deputatzione-ad-Pias-Causas)_, b. 8.
