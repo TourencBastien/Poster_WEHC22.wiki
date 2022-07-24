@@ -3,7 +3,7 @@
 In the Republic of Venice, the handling of a new issue of- ten required the creation of new magistracies. On April 12th 1766, the Senate voted to establish the _[Deputazione ad Pias Causas](https://github.com/TourencBastien/Poster_WEHC22/wiki/Deputatzione-ad-Pias-Causas)_  to identify and confiscate the property of regular establishments deemed useless in view of their number – those with less than twelve members. The _[Aggiunto Sopra Monasteri](https://github.com/TourencBastien/Poster_WEHC22/wiki/Aggiunto-Sopra-Monasteri)_, instituted later in Septembre 1768, was responsible for auctioning off the property.
 
 ## Aim of the reformes
-The aim of the reformers was to reverse the balance of power between Church and State once and for all in favour of the latter. To do this, they had to seize the lands that were owned by the Church and bring it back under its direct authority. Indeed, in his report of June 12th 1767, Pietro Franceschi, the secretary of the Deputazione ad Pias Causas, wrote that :
+The aim of the reformers was to reverse the balance of power between Church and State once and for all in favour of the latter. To do this, they had to seize the lands that were owned by the Church and bring it back under its direct authority. Indeed, in his [report](https://github.com/TourencBastien/Poster_WEHC22/wiki/Report-from-June-12th-1766) of June 12th 1767, [Pietro Franceschi](https://github.com/TourencBastien/Poster_WEHC22/wiki/Pietro-Franceschi), the secretary of the Deputazione ad Pias Causas, wrote that :
 
 « The ultimate public object is to prevent the extermination of the Laity, just as the object of the Clergy is to prevent their own »
 
