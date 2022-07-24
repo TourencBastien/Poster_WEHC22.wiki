@@ -13,7 +13,7 @@ consiglio , fu pubblicata per le stam
 
 ### 3. Rapport de Franceschi
 
-Le [rapport](https://github.com/TourencBastien/Poster_WEHC22/wiki/Rapport-du-12-juin-1766) du 12 juin 1766 de Franceschi
+Le [rapport](https://github.com/TourencBastien/Poster_WEHC22/wiki/Report-from-June-12th-1766) du 12 juin 1766 de Franceschi
 
 
 Présents à différents endroits
