@@ -1,0 +1,28 @@
+# Context
+ 
+In the Republic of Venice, the handling of a new issue of- ten required the creation of new magistracies. On April 12th 1766, the Senate voted to establish the Deputazione ad Pias Causas to identify and confiscate the property of regular establishments deemed useless in view of their number – those with less than twelve members. The Ag- giunto Sopra Monasteri, instituted later in Septembre 1768, was responsible for auctioning off the property.
+
+## Aim of the reformes
+The aim of the reformers was to reverse the balance of power between Church and State once and for all in favour of the latter. To do this, they had to seize the lands that were owned by the Church and bring it back under its direct authority. Indeed, in his report of June 12th 1767, Pietro Franceschi, the secretary of the Deputazione ad Pias Causas, wrote that :
+
+« The ultimate public object is to prevent the extermination of the Laity, just as the object of the Clergy is to prevent their own »
+
+This rebalancing also enabled to reduce the public debt (redemption of the debt through the exchange of land) and to obtain liquidity for investments (profit from sales) as well as infrastructures through the reuse of ecclesiastical monuments (hospitals, schools). These sales coincid- ed with the transformation of the relationship to solidarity and the disqualification of charity in favour of state intervention.
+
+
+## Previous Reforms
+
+It was not the first attempt to limit ecclesiastical prop- erty for fiscal reasons and to prevent too many posses- sions from leaving families without hope of return. Two previous laws promulgated in 1536 and 1605 stipulated that property bequeathed to pious institutions of the city and duchy, and then of all Venetian territories, had to be sold within two years. These restrictions were very poor- ly applied in view of the growth of ecclesiastical property during the Counter-Reform period.
+
+## Related literature
+
+This episode has been discussed in the Venetian histo- riography in three ways: first, as one element among oth- ers of the reform policy (Venturi, 1989); second, as a stage in a long process that saw the Church and the Venetian state clash on jurisdictional issues and on the becoming of mortmain property (Agostini, 2002). Finally, in a case study limited to Benedictine establishments, Dino Bresan (2006) reconstituted the social profile of the buyers. This situation contrasts with the attention given in many studies to the modes of transmission and management of family patrimonies (Chauvard, 2005; Derosas, 1987), but also with the interest in the management of ecclesiastical patrimonies and the forms of ownership at the end of the Middle Ages (Masè, 2006 ; Hocquet 2020).
+
+## Defining ecclesiastical property
+
+Studying the first systematic resizing of the ecclesiastical patrimony by the Venetian authorities raises the ques- tion of its constitution, through donations, and its definition in the long process of the making of property. It can be understood as the participation of believers in an ecclesiological project (Brown, 2016; Toneatto, 2012) of occupation of the world (Piron, 2018).
+
+## Methodology
+
+Therefore, the first step is to explain why this reformation took place by understanding the Venetian reform con- text and the local debates on suppressions. The second step is to reconstruct the institutional dispositive devel- oped from pre-existing models (previous reforms, sales of commons). Finally, the core of my project is a system- atic study of the sales themselves, from which I develop case studies in order to understand the motivations of the buyers, the fate of the goods, and the possible trans- formation of the modes of exploitation and production.
+
