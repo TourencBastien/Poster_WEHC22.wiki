@@ -3,7 +3,7 @@
 ## The auction of the Kingdom of God : modelling the 1766 Ecclesiastical Property Reform in the Republic of Venice
 
 ### 1. Studying the 1766 Ecclesiastical Property Reform
-In the Republic of Venice, the handling of a new issue often required the creation of new magistracies. On 12 April 1766, the Senate voted to establish the _[Deputazione ad Pias Causas](https://github.com/TourencBastien/Poster_WEHC22/wiki/Deputatzione-ad-Pias-Causas)_ to identify and confiscate the property of regular establishments deemed useless in view of their numbers. The _[Aggiunto Sopra Monasteri](https://github.com/TourencBastien/Poster_WEHC22/wiki/Aggiunto-Sopra-Monasteri)_, instituted in September 1768, was responsible for auctioning off the property.
+In the Republic of Venice, the handling of a new issue often required the creation of new magistracies. On April 12th 1766, the Senate voted to establish the _[Deputazione ad Pias Causas](https://github.com/TourencBastien/Poster_WEHC22/wiki/Deputatzione-ad-Pias-Causas)_ to identify and confiscate the property of regular establishments deemed useless in view of their numbers. The _[Aggiunto Sopra Monasteri](https://github.com/TourencBastien/Poster_WEHC22/wiki/Aggiunto-Sopra-Monasteri)_, instituted in September 1768, was responsible for auctioning off the property.
 The understanding of this reform is to be included in the analysis of three different processes: 
 1. the economic and political reforms carried out by the oligarchic fringe of the patriciate; 
 2. the transformation of relations to land as a primary resource (from the sale of commons to new reflections on agriculture); 
