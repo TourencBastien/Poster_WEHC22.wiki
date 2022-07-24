@@ -1,6 +1,6 @@
 # Context
  
-In the Republic of Venice, the handling of a new issue of- ten required the creation of new magistracies. On April 12th 1766, the Senate voted to establish the Deputazione ad Pias Causas to identify and confiscate the property of regular establishments deemed useless in view of their number – those with less than twelve members. The Ag- giunto Sopra Monasteri, instituted later in Septembre 1768, was responsible for auctioning off the property.
+In the Republic of Venice, the handling of a new issue of- ten required the creation of new magistracies. On April 12th 1766, the Senate voted to establish the _[Deputazione ad Pias Causas](https://github.com/TourencBastien/Poster_WEHC22/wiki/Deputatzione-ad-Pias-Causas)_  to identify and confiscate the property of regular establishments deemed useless in view of their number – those with less than twelve members. The _[Aggiunto Sopra Monasteri](https://github.com/TourencBastien/Poster_WEHC22/wiki/Aggiunto-Sopra-Monasteri)_, instituted later in Septembre 1768, was responsible for auctioning off the property.
 
 ## Aim of the reformes
 The aim of the reformers was to reverse the balance of power between Church and State once and for all in favour of the latter. To do this, they had to seize the lands that were owned by the Church and bring it back under its direct authority. Indeed, in his report of June 12th 1767, Pietro Franceschi, the secretary of the Deputazione ad Pias Causas, wrote that :
@@ -26,3 +26,7 @@ Studying the first systematic resizing of the ecclesiastical patrimony by the Ve
 
 Therefore, the first step is to explain why this reformation took place by understanding the Venetian reform con- text and the local debates on suppressions. The second step is to reconstruct the institutional dispositive devel- oped from pre-existing models (previous reforms, sales of commons). Finally, the core of my project is a system- atic study of the sales themselves, from which I develop case studies in order to understand the motivations of the buyers, the fate of the goods, and the possible trans- formation of the modes of exploitation and production.
 
+
+# Auctions
+
+Following the establishment of the two aforementioned magistracies, the first decrees obliged the ecclesiasti- cal congregations to communicate the number of members in their establishments and to make an inventory of the property of those concerned. The dispositive set up enabled an inventory to be drown up, sometimes from kitchen equipment to agricultural estates, with surpris- ing continuity. Then the list of goods concerned by the sales was published in the chief town of the territory to which the institution was attached, as well as in Venice. Finally the auction was publicly announced in these same places, and it took place in _Piazza San Marco_.
