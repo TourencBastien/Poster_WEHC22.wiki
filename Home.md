@@ -1,6 +1,16 @@
-# Welcome to the wiki!
+# Welcome to the wiki of my WEHC22 Poster
+
+
+## The poster
+
+You can find an online extended version of the [poster](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Poster%20file/POSTER_2_V3-6.pdf) following this [link](https://github.com/TourencBastien/Poster_WEHC22/wiki/Poster-content).
+
+Figures and data are stored in a [repository](https://github.com/TourencBastien/Poster_WEHC22/tree/main/Documents). More informations will come !
+
 
 ## Proposal 
+
+Here is the proposal I send and was accepted.
 
 ### The auction of the Kingdom of God : modelling the 1766 Ecclesiastical Property Reform in the Republic of Venice
 
@@ -20,12 +30,6 @@ Based on magistracies’ documentation, I compose different cases studies. By va
 * the exercises of patrician civil servant students; 
 * reports and other administrative writings (of the Republic and of Rome).
 
-
-## The poster
-
-You can find an online extended version of the [poster](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Poster%20file/POSTER_2_V3-6.pdf) following this [link](https://github.com/TourencBastien/Poster_WEHC22/wiki/Poster-content).
-
-Figures and data are stored in a [repository](https://github.com/TourencBastien/Poster_WEHC22/tree/main/Documents). More informations will come !
 
 
 ## References
