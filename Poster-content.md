@@ -23,7 +23,7 @@ This situation contrasts with the attention given in many studies to the modes o
 
 ## Defining ecclesiastical property
 
-Studying the first systematic resizing of the ecclesiastical patrimony by the Venetian authorities raises the ques- tion of its constitution, through donations, and its definition in the long process of the making of property. It can be understood as the participation of believers in an ecclesiological project ([Brown, 2016](#Brown16); [Toneatto, 2012](#Toneatto12)) of occupation of the world ([Piron, 2018](#Piron18)).
+Studying the first systematic resizing of the ecclesiastical patrimony by the Venetian authorities raises the ques- tion of its constitution, through donations, and its definition in the long process of the making of property. It can be understood as the participation of believers in an ecclesiological project ([Brown, 2012](#Brown12); [Toneatto, 2012](#Toneatto12)) of occupation of the world ([Piron, 2018](#Piron18)).
 
 ## Methodology
 
