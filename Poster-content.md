@@ -7,16 +7,19 @@ The aim of the reformers was to reverse the balance of power between Church and 
 
 >« The ultimate public object is to prevent the extermination of the Laity, just as the object of the Clergy is to prevent their own <sup>[1](#ft1)</sup> »
 
-This rebalancing also enabled to reduce the public debt (redemption of the debt through the exchange of land) and to obtain liquidity for investments (profit from sales) as well as infrastructures through the reuse of ecclesiastical monuments (hospitals, schools). These sales coincid- ed with the transformation of the relationship to solidarity and the disqualification of charity in favour of state intervention.
+This rebalancing also enabled to reduce the public debt (redemption of the debt through the exchange of land) and to obtain liquidity for investments (profit from sales) as well as infrastructures through the reuse of ecclesiastical monuments (hospitals, schools). These sales coincided with the transformation of the relationship to solidarity and the disqualification of charity in favour of state intervention.
 
 
 ## Previous Reforms
 
-It was not the first attempt to limit ecclesiastical prop- erty for fiscal reasons and to prevent too many posses- sions from leaving families without hope of return. Two previous laws promulgated in 1536 and 1605 stipulated that property bequeathed to pious institutions of the city and duchy, and then of all Venetian territories, had to be sold within two years. These restrictions were very poor- ly applied in view of the growth of ecclesiastical property during the Counter-Reform period.
+It was not the first attempt to limit ecclesiastical property for fiscal reasons and to prevent too many possessions from leaving families without hope of return. Two previous laws promulgated in 1536 and 1605 stipulated that property bequeathed to pious institutions of the city and duchy, and then of all Venetian territories, had to be sold within two years. These restrictions were very poorly applied in view of the growth of ecclesiastical property during the Counter-Reform period.
 
 ## Related literature
 
-This episode has been discussed in the Venetian histo- riography in three ways: first, as one element among oth- ers of the reform policy (Venturi, 1989); second, as a stage in a long process that saw the Church and the Venetian state clash on jurisdictional issues and on the becoming of mortmain property (Agostini, 2002). Finally, in a case study limited to Benedictine establishments, Dino Bresan (2006) reconstituted the social profile of the buyers. This situation contrasts with the attention given in many studies to the modes of transmission and management of family patrimonies (Chauvard, 2005; Derosas, 1987), but also with the interest in the management of ecclesiastical patrimonies and the forms of ownership at the end of the Middle Ages (Masè, 2006 ; Hocquet 2020).
+This episode has been discussed in the Venetian historiography in three ways: first, as one element among others of the reform policy ([Venturi, 1989](#Venturi89))
+; second, as a stage in a long process that saw the Church and the Venetian state clash on jurisdictional issues and on the becoming of mortmain property ([Agostini, 2002](#Agostini02)). 
+Finally, in a case study limited to Benedictine establishments, Dino Bresan ([2006](#Bressan06)) reconstituted the social profile of the buyers. 
+This situation contrasts with the attention given in many studies to the modes of transmission and management of family patrimonies ([Chauvard, 2005](#Chauvard05); [Derosas, 1987](Derosas87)), but also with the interest in the management of ecclesiastical patrimonies and the forms of ownership at the end of the Middle Ages ([Masè, 2006](#Masè06) ; [Hocquet, 2020](#Hocquet20)).
 
 ## Defining ecclesiastical property
 
@@ -24,14 +27,14 @@ Studying the first systematic resizing of the ecclesiastical patrimony by the Ve
 
 ## Methodology
 
-Therefore, the first step is to explain why this reformation took place by understanding the Venetian reform con- text and the local debates on suppressions. The second step is to reconstruct the institutional dispositive devel- oped from pre-existing models (previous reforms, sales of commons). Finally, the core of my project is a system- atic study of the sales themselves, from which I develop case studies in order to understand the motivations of the buyers, the fate of the goods, and the possible trans- formation of the modes of exploitation and production.
+Therefore, the first step is to explain why this reformation took place by understanding the Venetian reform con- text and the local debates on suppressions. The second step is to reconstruct the institutional dispositive developed from pre-existing models (previous reforms, sales of commons). Finally, the core of my project is a systematic study of the sales themselves, from which I develop case studies in order to understand the motivations of the buyers, the fate of the goods, and the possible transformation of the modes of exploitation and production.
 
 
 # Auctions
 
 ## Process
 
-Following the establishment of the two aforementioned magistracies, the first decrees obliged the ecclesiasti- cal congregations to communicate the number of members in their establishments and to make an inventory of the property of those concerned. The dispositive set up enabled an inventory to be drown up, sometimes from kitchen equipment to agricultural estates, with surprising continuity. Then the list of goods concerned by the sales was published in the chief town of the territory to which the institution was attached, as well as in Venice. Finally the auction was publicly announced in these same places, and it took place in _Piazza San Marco_.
+Following the establishment of the two aforementioned magistracies, the first decrees obliged the ecclesiastical congregations to communicate the number of members in their establishments and to make an inventory of the property of those concerned. The dispositive set up enabled an inventory to be drown up, sometimes from kitchen equipment to agricultural estates, with surprising continuity. Then the list of goods concerned by the sales was published in the chief town of the territory to which the institution was attached, as well as in Venice. Finally the auction was publicly announced in these same places, and it took place in _Piazza San Marco_.
 
 ## Scale
 
@@ -45,7 +48,7 @@ Most represented cities: Vicenza (10), Padova (9), Venezia (8), Verona (8)
 
 ## Timeline
 
-There were just over 400 sales between the early 1770s and the end of 1796. There was an initial period of intense seizures and sales, but from 1774 onwards the reformist party lost its influence. The pro-Roman party then sus- pended the sales. The number of sales did not increase again until the early 1780s [Figure 2 & 3].
+There were just over 400 sales between the early 1770s and the end of 1796. There was an initial period of intense seizures and sales, but from 1774 onwards the reformist party lost its influence. The pro-Roman party then suspended the sales. The number of sales did not increase again until the early 1780s [Figure 2 & 3].
 
 **Figure 2. Sales over time 1**
 ![](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_number.png)
@@ -66,7 +69,7 @@ Napoleonic occupation (1806: orange; 1810: yellow), using Dumond (2011).
 
 ## Prices
 
-In most transactions, property was exchanged for pub- lic debt bonds. These confiscations resulted in a double transfer of land from the church to the state and then to private individuals - and also a transfer of cash from pri- vate individuals to the state, especially to cover the pub- lic deficit.
+In most transactions, property was exchanged for pub- lic debt bonds. These confiscations resulted in a double transfer of land from the church to the state and then to private individuals - and also a transfer of cash from private individuals to the state, especially to cover the pub- lic deficit.
 The average price of goods sold was £16.000, with a me- dian price of £3.500. This was more than ten times the average annual wage of a worker which was then £297 (Zannini, 1999).
 
 ## Buyers
@@ -90,10 +93,28 @@ From [inventories](https://github.com/TourencBastien/Poster_WEHC22/wiki/Aggiunto
 **And here some details<sup>[3](#ft3)</sup>**
 ![](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Archive%20documents/IMG_8182.jpeg)
 
-# References
+# Notes
 
 <a name="ft1">1</a>: ASVe, _[Deputazione ad Pias Causas](https://github.com/TourencBastien/Poster_WEHC22/wiki/Deputatzione-ad-Pias-Causas)_, b. 8.
 
 <a name="ft2">2</a>: ASVe, _[Aggiunto Sopra Monasteri](https://github.com/TourencBastien/Poster_WEHC22/wiki/Aggiunto-sopra-Monaster)_, b. 84, f. 69.
 
 <a name="ft3">3</a>: _Ibid._
+
+# References
+
+Filiberto <a name="Agostini02">Agostini</a>, _Istituzioni ecclesiastiche e potere politico in area veneta (1754-1866)_, Venice, 2002.
+
+Dino <a name="Bressan06">Bressan</a>, "La Deputazione ad pias causas e la comunità benedettina : soppressioni e vendite (1768-1773)", _Archivio Veneto_, Venice, 2006, pp. 45-62.
+
+Jean-François <a name="Chauvard05">Chauvard</a>, _La Circulation des biens à Venise. Stratégies patrimoniales et marché immobilier (1600-1750)_, Roma, 2005.
+
+Renzo  <a name="Derosas87">Derosas</a>, "I Querini Stampalia. Vicende patrimoniali dal Cinque all’Ottocento", _in_ R. Busseto & M. Gambier (dir.), _I Querini Stampalia. Un ritratto di famiglia nel settecento veneziano_, Venice, 1987.
+
+Jean-Claude <a name="Hocquet20">Hocquet</a>, _Les monastères vénitiens et l’argent : Le temporel des monastères bénédictins_, Roma, 2020.
+
+Frederica <a name="Masè06">Masè</a>, _Patrimoines immobilier ecclésiastiques dans la Venise médiévale (XIe-XVe siècle). Une lecture de la ville_, Roma, 2006.
+
+Francesco <a name="Venturi89">Venturi</a>, _Settecento riformatore, V, L’Italia dei Lumi, 2, La Repubblica di Venezia_, Turino, 1989.
+
+
