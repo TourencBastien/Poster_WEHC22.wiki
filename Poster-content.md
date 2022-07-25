@@ -33,11 +33,11 @@ Following the establishment of the two aforementioned magistracies, the first de
 
 ![Figure 1. Sales over time 1](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_number.png)
 
-! [Figure 2. Sales over time 2](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_density.png)
+![Figure 2. Sales over time 2](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_density.png)
 
-! [Figure 3. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/carte_poster2-3.pdf)
+![Figure 3. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/carte_poster2-3.pdf)
 
-! [Figure 4. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/[carte_poster2-3](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/venise_suppressions.png).pdf)
+![Figure 4. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/[carte_poster2-3](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/venise_suppressions.png).pdf)
 
 # Framing the Auctions
 
