@@ -23,7 +23,7 @@ This situation contrasts with the attention given in many studies to the modes o
 
 ## Defining ecclesiastical property
 
-Studying the first systematic resizing of the ecclesiastical patrimony by the Venetian authorities raises the ques- tion of its constitution, through donations, and its definition in the long process of the making of property. It can be understood as the participation of believers in an ecclesiological project (Brown, 2016; Toneatto, 2012) of occupation of the world (Piron, 2018).
+Studying the first systematic resizing of the ecclesiastical patrimony by the Venetian authorities raises the ques- tion of its constitution, through donations, and its definition in the long process of the making of property. It can be understood as the participation of believers in an ecclesiological project ([Brown, 2016](#Brown16); [Toneatto, 2012](#Toneatto12)) of occupation of the world ([Piron, 2018](#Piron18)).
 
 ## Methodology
 
@@ -107,6 +107,8 @@ Filiberto <a name="Agostini02">Agostini</a>, _Istituzioni ecclesiastiche e poter
 
 Dino <a name="Bressan06">Bressan</a>, "La Deputazione ad pias causas e la comunità benedettina : soppressioni e vendite (1768-1773)", _Archivio Veneto_, Venice, 2006, pp. 45-62.
 
+Peter <a name="Brown12">Brown</a>, <a _Through the Eye of a Needle. Wealth, the Fall of Rome, and the Making of Christianity in the West 350–550 AD_, Princeton, 2012.
+
 Jean-François <a name="Chauvard05">Chauvard</a>, _La Circulation des biens à Venise. Stratégies patrimoniales et marché immobilier (1600-1750)_, Roma, 2005.
 
 Renzo  <a name="Derosas87">Derosas</a>, "I Querini Stampalia. Vicende patrimoniali dal Cinque all’Ottocento", _in_ R. Busseto & M. Gambier (dir.), _I Querini Stampalia. Un ritratto di famiglia nel settecento veneziano_, Venice, 1987.
@@ -114,6 +116,10 @@ Renzo  <a name="Derosas87">Derosas</a>, "I Querini Stampalia. Vicende patrimonia
 Jean-Claude <a name="Hocquet20">Hocquet</a>, _Les monastères vénitiens et l’argent : Le temporel des monastères bénédictins_, Roma, 2020.
 
 Frederica <a name="Masè06">Masè</a>, _Patrimoines immobilier ecclésiastiques dans la Venise médiévale (XIe-XVe siècle). Une lecture de la ville_, Roma, 2006.
+
+Sylvain <a name="Piron18">Piron</a>, _L'Occupation du monde_, Bruxelles, 2018.
+
+Valentina <a name="Toneatto12">Toneatto</a>, _Les banquiers du seigneur. Évêques et moines face à la richesse (IVe-début IXe siècle)_, Rennes, 2012.
 
 Francesco <a name="Venturi89">Venturi</a>, _Settecento riformatore, V, L’Italia dei Lumi, 2, La Repubblica di Venezia_, Turino, 1989.
 
