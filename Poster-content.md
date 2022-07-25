@@ -82,12 +82,18 @@ Descriptions give an overview of land structures, but the most interesting analy
 
 ### Example of a set of lands of the Abbazia di Leno (Brescia) 
 
-**Figure 7. La possessione detta la Casella delineata fra le sue coerenze**
+From [inventories](https://github.com/TourencBastien/Poster_WEHC22/wiki/Aggiunto-Sopra-Monasteri#inventories-sent-by-ecclesiastical-institutions) of properties of ecclesiastical establishments we can have an overview of sold lands.
+
+**Figure 7. La possessione detta la Casella delineata fra le sue coerenze<sup>[2](#ft2)</sup>**
 ![](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Archive%20documents/IMG_8180.jpeg)
 
-**And here some details**
+**And here some details<sup>[3](#ft3)</sup>**
 ![](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Archive%20documents/IMG_8182.jpeg)
 
 # References
 
 <a name="ft1">1</a>: ASVe, _[Deputazione ad Pias Causas](https://github.com/TourencBastien/Poster_WEHC22/wiki/Deputatzione-ad-Pias-Causas)_, b. 8.
+
+<a name="ft2">2</a>: ASVe, _[Aggiunto Sopra Monasteri](https://github.com/TourencBastien/Poster_WEHC22/wiki/Aggiunto-sopra-Monasteri]_, b. 84, f. 69.
+
+<a name="ft3">3</a>: _Ibid._
