@@ -31,6 +31,21 @@ Therefore, the first step is to explain why this reformation took place by under
 
 Following the establishment of the two aforementioned magistracies, the first decrees obliged the ecclesiasti- cal congregations to communicate the number of members in their establishments and to make an inventory of the property of those concerned. The dispositive set up enabled an inventory to be drown up, sometimes from kitchen equipment to agricultural estates, with surpris- ing continuity. Then the list of goods concerned by the sales was published in the chief town of the territory to which the institution was attached, as well as in Venice. Finally the auction was publicly announced in these same places, and it took place in _Piazza San Marco_.
 
+# Prices
+
+In most transactions, property was exchanged for pub- lic debt bonds. These confiscations resulted in a double transfer of land from the church to the state and then to private individuals - and also a transfer of cash from pri- vate individuals to the state, especially to cover the pub- lic deficit.
+The average price of goods sold was £16.000, with a me- dian price of £3.500. This was more than ten times the average annual wage of a worker which was then £297 (Zannini, 1999).
+
+# Buyers
+
+There were 349 buyers, 322 bought only one property, 10 bought three or more. Among them there were 35 insti- tutional buyers, 40 Venetian nobles, 4 women, of which 3 were Venetian nobles.
+These sales were very good deals for the big buyers who belonged to the patrician oligarchy, the same one that had initiated the suppressions. Andrea Querini who bought the property of Santa Maria della Riviera for 99.000 duc- ats, was the best known figure of this mixture of public and private interest.
+More than 20% of purchasers bought in groups, this is an important phenomenon. There are more than 50 sib- lings who operated together. There are two possible ex- planations for these associations: because large amounts of capital had to be raised or because they were already operating together on other transactions. It is highly like- ly that these buyers were using fideicommis trust capital (Chauvard, 2018).
+
+# Lands
+
+The goods sold were mainly agricultural land. They were- basically of two kinds: fields (campo, pezzo di terra) and larger properties (possessione) [Figure 7]. Their exploita- tion was delegated to tenants who paid a rent in cash or in kind (grain, chickens, etc.).
+Descriptions give an overview of land structures, but the most interesting analysis will be to compare this phase with the later management by lay purchasers, taking into account the transformation of rights on land.
 
 # References
 
