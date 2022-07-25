@@ -94,6 +94,6 @@ From [inventories](https://github.com/TourencBastien/Poster_WEHC22/wiki/Aggiunto
 
 <a name="ft1">1</a>: ASVe, _[Deputazione ad Pias Causas](https://github.com/TourencBastien/Poster_WEHC22/wiki/Deputatzione-ad-Pias-Causas)_, b. 8.
 
-<a name="ft2">2</a>: ASVe, _[Aggiunto Sopra Monasteri](https://github.com/TourencBastien/Poster_WEHC22/wiki/Aggiunto-sopra-Monasteri]_, b. 84, f. 69.
+<a name="ft2">2</a>: ASVe, _[Aggiunto Sopra Monasteri](https://github.com/TourencBastien/Poster_WEHC22/wiki/Aggiunto-sopra-Monaster)_, b. 84, f. 69.
 
 <a name="ft3">3</a>: _Ibid._
