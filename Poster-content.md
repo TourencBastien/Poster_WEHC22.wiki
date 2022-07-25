@@ -39,7 +39,7 @@ Nb of institutions: 206
 Urban vs Rural institutions: 82 / 124
 Most represented cities: Vicenza (10), Padova (9), Venezia (8), Verona (8)
 
-![Figure 1. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/carte_poster2-3.pdf)
+![Figure 1. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/carte_poster2-3.png)
 
 
 ## Timeline
@@ -55,7 +55,7 @@ There were just over 400 sales between the early 1770s and the end of 1796. Ther
 Comparison of the extent of sales after the 1766 reform and during the
 Napoleonic occupation (1806: orange; 1810: yellow), using Dumond (2011).
 
-![Figure 4. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/[carte_poster2-3](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/venise_suppressions.png).pdf)
+![Figure 4. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/[carte_poster2-3](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/venise_suppressions.png).png)
 
 
 
