@@ -12,7 +12,7 @@ I have paid close attention to the _buste_ in the inventories made by the eccles
 3. making the join with the descriptions of the properties in the sales files, this could lead me to:
 >1. explain how institutions were broken down into lots (for 45% of institutions, their properties are sold in at least two lots); 
 
-> expand the analysis of the price of property sales by adding other information;
+>2. expand the analysis of the price of property sales by adding other information;
 
->  understand how the landed property of these institutions was integrated into the different territories of the Republic of Venice (with the maps, we have the boundaries (_confronts_).
+>3.  understand how the landed property of these institutions was integrated into the different territories of the Republic of Venice (with the maps, we have the boundaries (_confronts_).
 
