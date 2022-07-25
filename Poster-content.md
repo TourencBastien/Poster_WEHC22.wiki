@@ -58,7 +58,7 @@ There were just over 400 sales between the early 1770s and the end of 1796. Ther
 ## A focus on Venice
 
 Comparison of the extent of sales after the 1766 reform and during the
-Napoleonic occupation (1806: orange; 1810: yellow), using Dumond ([2011](#Dumond11)).
+Napoleonic occupation (1806: orange; 1810: yellow), using Dumont ([2011](#Dumont11)).
 
 **Figure 4. Map of suppressed institutions**
 ![](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/venise_suppressions.png)
@@ -70,7 +70,7 @@ Napoleonic occupation (1806: orange; 1810: yellow), using Dumond ([2011](#Dumond
 ## Prices
 
 In most transactions, property was exchanged for pub- lic debt bonds. These confiscations resulted in a double transfer of land from the church to the state and then to private individuals - and also a transfer of cash from private individuals to the state, especially to cover the public deficit.
-The average price of goods sold was £16.000, with a me- dian price of £3.500. This was more than ten times the average annual wage of a worker which was then £297 ([Zannini, 1999](#Zannini99)).
+The average price of goods sold was £16.000, with a me- dian price of £3.500. This was more than ten times the average annual wage of a worker which was then £297 ([Zannini, 1998](#Zannini98)).
 
 ## Buyers
 
@@ -127,6 +127,6 @@ Valentina <a name="Toneatto12">Toneatto</a>, _Les banquiers du seigneur. Évêqu
 
 Francesco <a name="Venturi89">Venturi</a>, _Settecento riformatore, V, L’Italia dei Lumi, 2, La Repubblica di Venezia_, Turino, 1989.
 
-Andrea Zannini, 1998, "La finanza pubblica : bilanci, fisco, moneta e debito pubblico", _Storia di Venezia, vol. 8, L’ultima fase della Serenissima_, Roma, 1998, p. 431-477.
+Andrea <a name="Zannini98">Zannini</a>, "La finanza pubblica : bilanci, fisco, moneta e debito pubblico", _Storia di Venezia, vol. 8, L’ultima fase della Serenissima_, Roma, 1998, p. 431-477.
 
 
