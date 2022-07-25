@@ -29,15 +29,35 @@ Therefore, the first step is to explain why this reformation took place by under
 
 # Auctions
 
-Following the establishment of the two aforementioned magistracies, the first decrees obliged the ecclesiasti- cal congregations to communicate the number of members in their establishments and to make an inventory of the property of those concerned. The dispositive set up enabled an inventory to be drown up, sometimes from kitchen equipment to agricultural estates, with surpris- ing continuity. Then the list of goods concerned by the sales was published in the chief town of the territory to which the institution was attached, as well as in Venice. Finally the auction was publicly announced in these same places, and it took place in _Piazza San Marco_.
+## Process
 
-![Figure 1. Sales over time 1](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_number.png)
+Following the establishment of the two aforementioned magistracies, the first decrees obliged the ecclesiasti- cal congregations to communicate the number of members in their establishments and to make an inventory of the property of those concerned. The dispositive set up enabled an inventory to be drown up, sometimes from kitchen equipment to agricultural estates, with surprising continuity. Then the list of goods concerned by the sales was published in the chief town of the territory to which the institution was attached, as well as in Venice. Finally the auction was publicly announced in these same places, and it took place in _Piazza San Marco_.
 
-![Figure 2. Sales over time 2](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_density.png)
+## Scale
 
-![Figure 3. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/carte_poster2-3.pdf)
+Nb of institutions: 206
+Urban vs Rural institutions: 82 / 124
+Most represented cities: Vicenza (10), Padova (9), Venezia (8), Verona (8)
+
+![Figure 1. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/carte_poster2-3.pdf)
+
+
+## Timeline
+
+There were just over 400 sales between the early 1770s and the end of 1796. There was an initial period of intense seizures and sales, but from 1774 onwards the reformist party lost its influence. The pro-Roman party then sus- pended the sales. The number of sales did not increase again until the early 1780s [Figure 2 & 3].
+
+![Figure 2. Sales over time 1](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_number.png)
+
+![Figure 3. Sales over time 2](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_density.png)
+
+## A focus on Venice
+
+Comparison of the extent of sales after the 1766 reform and during the
+Napoleonic occupation (1806: orange; 1810: yellow), using Dumond (2011).
 
 ![Figure 4. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/[carte_poster2-3](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/venise_suppressions.png).pdf)
+
+
 
 # Framing the Auctions
 
