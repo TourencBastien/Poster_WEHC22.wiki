@@ -1,6 +1,6 @@
 # Welcome to the Poster_WEHC22 wiki!
 
-Work in progress : the latest version is not released yet.
+**Work in progress : the latest version is not released yet.**
 
 
 ## The auction of the Kingdom of God : modelling the 1766 Ecclesiastical Property Reform in the Republic of Venice
