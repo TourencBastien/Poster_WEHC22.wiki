@@ -77,6 +77,13 @@ More than 20% of purchasers bought in groups, this is an important phenomenon. T
 The goods sold were mainly agricultural land. They were- basically of two kinds: fields (campo, pezzo di terra) and larger properties (possessione) [Figure 7]. Their exploita- tion was delegated to tenants who paid a rent in cash or in kind (grain, chickens, etc.).
 Descriptions give an overview of land structures, but the most interesting analysis will be to compare this phase with the later management by lay purchasers, taking into account the transformation of rights on land.
 
+### Example of a set of lands of the Abbazia di Leno (Brescia) 
+
+![La possessione detta la Casella delineata fra le sue coerenze](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Archive%20documents/IMG_8180.jpeg)
+
+And here some 
+![details](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Archive%20documents/IMG_8182.jpeg)
+
 # References
 
 <a name="ft1">1</a>: ASVe, _[Deputazione ad Pias Causas](https://github.com/TourencBastien/Poster_WEHC22/wiki/Deputatzione-ad-Pias-Causas)_, b. 8.
