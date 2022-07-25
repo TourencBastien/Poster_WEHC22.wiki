@@ -22,6 +22,10 @@ Based on magistracies’ documentation, I compose different cases studies. By va
 * reports and other administrative writings (of the Republic and of Rome).
 
 
+### 3. The poster
+
+You can find the poster content with following [link](https://github.com/TourencBastien/Poster_WEHC22/wiki/Poster-content)
+
 
 ## References
 
