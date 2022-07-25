@@ -39,23 +39,26 @@ Nb of institutions: 206
 Urban vs Rural institutions: 82 / 124
 Most represented cities: Vicenza (10), Padova (9), Venezia (8), Verona (8)
 
-![Figure 1. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/carte_poster2-3.png)
+**Figure 1. Map of suppressed institutions**
+![](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/carte_poster2-3.png)
 
 
 ## Timeline
 
 There were just over 400 sales between the early 1770s and the end of 1796. There was an initial period of intense seizures and sales, but from 1774 onwards the reformist party lost its influence. The pro-Roman party then sus- pended the sales. The number of sales did not increase again until the early 1780s [Figure 2 & 3].
 
-![Figure 2. Sales over time 1](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_number.png)
-
-![Figure 3. Sales over time 2](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_density.png)
+**Figure 2. Sales over time 1**
+![](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_number.png)
+**Figure 3. Sales over time 2**
+![](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_density.png)
 
 ## A focus on Venice
 
 Comparison of the extent of sales after the 1766 reform and during the
 Napoleonic occupation (1806: orange; 1810: yellow), using Dumond (2011).
 
-![Figure 4. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/venise_suppressions.png)
+**Figure 4. Map of suppressed institutions**
+![](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/venise_suppressions.png)
 
 
 
@@ -79,10 +82,11 @@ Descriptions give an overview of land structures, but the most interesting analy
 
 ### Example of a set of lands of the Abbazia di Leno (Brescia) 
 
-![La possessione detta la Casella delineata fra le sue coerenze](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Archive%20documents/IMG_8180.jpeg)
+**Figure 7. La possessione detta la Casella delineata fra le sue coerenze**
+![](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Archive%20documents/IMG_8180.jpeg)
 
-And here some details
-!(https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Archive%20documents/IMG_8182.jpeg)
+**And here some details**
+![](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Archive%20documents/IMG_8182.jpeg)
 
 # References
 
