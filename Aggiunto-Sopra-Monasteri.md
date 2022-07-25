@@ -10,7 +10,9 @@ I have paid close attention to the _buste_ in the inventories made by the eccles
 1. understanding the heterogeneity of ecclesiastical responses to the same request from the administration (there are lists of goods, plans, inventories of furniture, from kitchens to libraries to liturgical objects - true pre-death inventories of Venetian ecclesiastical institutions) ;
 2. a study of the knowledge and techniques necessary for the material realization of the numerous plans (this is not a priority questioning, but of a certain scientific importance);
 3. making the join with the descriptions of the properties in the sales files, this could lead me to:
-	a. explain how institutions were broken down into lots (for 45% of institutions, their properties are sold in at least two lots); 
-	b. expand the analysis of the price of property sales by adding other information;
-	c. understand how the landed property of these institutions was integrated into the different territories of the Republic of Venice (with the maps, we have the boundaries (_confronts_).
+>1. explain how institutions were broken down into lots (for 45% of institutions, their properties are sold in at least two lots); 
+
+> expand the analysis of the price of property sales by adding other information;
+
+>  understand how the landed property of these institutions was integrated into the different territories of the Republic of Venice (with the maps, we have the boundaries (_confronts_).
 
