@@ -5,7 +5,7 @@ In the Republic of Venice, the handling of a new issue of- ten required the crea
 ## Aim of the reformes
 The aim of the reformers was to reverse the balance of power between Church and State once and for all in favour of the latter. To do this, they had to seize the lands that were owned by the Church and bring it back under its direct authority. Indeed, in his [report](https://github.com/TourencBastien/Poster_WEHC22/wiki/Report-from-June-12th-1766) of June 12th 1767, [Pietro Franceschi](https://github.com/TourencBastien/Poster_WEHC22/wiki/Pietro-Franceschi), the secretary of the Deputazione ad Pias Causas, wrote that :
 
-« The ultimate public object is to prevent the extermination of the Laity, just as the object of the Clergy is to prevent their own <sup>[1](#ft1)</sup> »
+>« The ultimate public object is to prevent the extermination of the Laity, just as the object of the Clergy is to prevent their own <sup>[1](#ft1)</sup> »
 
 This rebalancing also enabled to reduce the public debt (redemption of the debt through the exchange of land) and to obtain liquidity for investments (profit from sales) as well as infrastructures through the reuse of ecclesiastical monuments (hospitals, schools). These sales coincid- ed with the transformation of the relationship to solidarity and the disqualification of charity in favour of state intervention.
 
