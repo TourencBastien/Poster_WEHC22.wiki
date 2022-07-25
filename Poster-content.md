@@ -81,8 +81,8 @@ Descriptions give an overview of land structures, but the most interesting analy
 
 ![La possessione detta la Casella delineata fra le sue coerenze](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Archive%20documents/IMG_8180.jpeg)
 
-And here some 
-![details](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Archive%20documents/IMG_8182.jpeg)
+And here some details
+!(https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Archive%20documents/IMG_8182.jpeg)
 
 # References
 
