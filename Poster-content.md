@@ -58,7 +58,7 @@ There were just over 400 sales between the early 1770s and the end of 1796. Ther
 ## A focus on Venice
 
 Comparison of the extent of sales after the 1766 reform and during the
-Napoleonic occupation (1806: orange; 1810: yellow), using Dumond (2011).
+Napoleonic occupation (1806: orange; 1810: yellow), using Dumond ([2011](#Dumond11)).
 
 **Figure 4. Map of suppressed institutions**
 ![](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/venise_suppressions.png)
@@ -69,18 +69,18 @@ Napoleonic occupation (1806: orange; 1810: yellow), using Dumond (2011).
 
 ## Prices
 
-In most transactions, property was exchanged for pub- lic debt bonds. These confiscations resulted in a double transfer of land from the church to the state and then to private individuals - and also a transfer of cash from private individuals to the state, especially to cover the pub- lic deficit.
-The average price of goods sold was £16.000, with a me- dian price of £3.500. This was more than ten times the average annual wage of a worker which was then £297 (Zannini, 1999).
+In most transactions, property was exchanged for pub- lic debt bonds. These confiscations resulted in a double transfer of land from the church to the state and then to private individuals - and also a transfer of cash from private individuals to the state, especially to cover the public deficit.
+The average price of goods sold was £16.000, with a me- dian price of £3.500. This was more than ten times the average annual wage of a worker which was then £297 ([Zannini, 1999](#Zannini99)).
 
 ## Buyers
 
 There were 349 buyers, 322 bought only one property, 10 bought three or more. Among them there were 35 insti- tutional buyers, 40 Venetian nobles, 4 women, of which 3 were Venetian nobles.
 These sales were very good deals for the big buyers who belonged to the patrician oligarchy, the same one that had initiated the suppressions. Andrea Querini who bought the property of Santa Maria della Riviera for 99.000 duc- ats, was the best known figure of this mixture of public and private interest.
-More than 20% of purchasers bought in groups, this is an important phenomenon. There are more than 50 sib- lings who operated together. There are two possible ex- planations for these associations: because large amounts of capital had to be raised or because they were already operating together on other transactions. It is highly like- ly that these buyers were using fideicommis trust capital (Chauvard, 2018).
+More than 20% of purchasers bought in groups, this is an important phenomenon. There are more than 50 sib- lings who operated together. There are two possible ex- planations for these associations: because large amounts of capital had to be raised or because they were already operating together on other transactions. It is highly likely that these buyers were using fideicommis trust capital ([Chauvard, 2018](#Chauvard18)).
 
 ## Lands
 
-The goods sold were mainly agricultural land. They were- basically of two kinds: fields (campo, pezzo di terra) and larger properties (possessione) [Figure 7]. Their exploita- tion was delegated to tenants who paid a rent in cash or in kind (grain, chickens, etc.).
+The goods sold were mainly agricultural land. They were basically of two kinds: fields (campo, pezzo di terra) and larger properties (possessione) [Figure 7]. Their exploita- tion was delegated to tenants who paid a rent in cash or in kind (grain, chickens, etc.).
 Descriptions give an overview of land structures, but the most interesting analysis will be to compare this phase with the later management by lay purchasers, taking into account the transformation of rights on land.
 
 ### Example of a set of lands of the Abbazia di Leno (Brescia) 
@@ -111,7 +111,11 @@ Peter <a name="Brown12">Brown</a>, _Through the Eye of a Needle. Wealth, the Fal
 
 Jean-François <a name="Chauvard05">Chauvard</a>, _La Circulation des biens à Venise. Stratégies patrimoniales et marché immobilier (1600-1750)_, Roma, 2005.
 
-Renzo  <a name="Derosas87">Derosas</a>, "I Querini Stampalia. Vicende patrimoniali dal Cinque all’Ottocento", _in_ R. Busseto & M. Gambier (dir.), _I Querini Stampalia. Un ritratto di famiglia nel settecento veneziano_, Venice, 1987.
+Jean-François <a name="Chauvard18">Chauvard</a>, _Lier et délier la propriété. Tutelle publique et administration des fidéicommis à Venise aux derniers siècles de la République_, Roma, 2018.
+
+Renzo <a name="Derosas87">Derosas</a>, "I Querini Stampalia. Vicende patrimoniali dal Cinque all’Ottocento", _in_ R. Busseto & M. Gambier (dir.), _I Querini Stampalia. Un ritratto di famiglia nel settecento veneziano_, Venice, 1987.
+
+Isabelle <a name="Dumont11">Dumont</a>, Map "Soppressione dei conventi e dei monasteri nel Regno italico", 2011 in _Atlante storico dell'Italia rivoluzionaria e napoleonica_, Roma, 2012 
 
 Jean-Claude <a name="Hocquet20">Hocquet</a>, _Les monastères vénitiens et l’argent : Le temporel des monastères bénédictins_, Roma, 2020.
 
@@ -122,5 +126,7 @@ Sylvain <a name="Piron18">Piron</a>, _L'Occupation du monde_, Bruxelles, 2018.
 Valentina <a name="Toneatto12">Toneatto</a>, _Les banquiers du seigneur. Évêques et moines face à la richesse (IVe-début IXe siècle)_, Rennes, 2012.
 
 Francesco <a name="Venturi89">Venturi</a>, _Settecento riformatore, V, L’Italia dei Lumi, 2, La Repubblica di Venezia_, Turino, 1989.
+
+Andrea Zannini, 1998, "La finanza pubblica : bilanci, fisco, moneta e debito pubblico", _Storia di Venezia, vol. 8, L’ultima fase della Serenissima_, Roma, 1998, p. 431-477.
 
 
