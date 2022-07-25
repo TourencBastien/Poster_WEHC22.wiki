@@ -23,7 +23,7 @@ Based on magistracies’ documentation, I compose different cases studies. By va
 
 ## The poster
 
-You can find the poster content with following [link](https://github.com/TourencBastien/Poster_WEHC22/wiki/Poster-content)
+You can find the [poster](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Poster%20file/POSTER_2_V3-6.pdf) content with following [link](https://github.com/TourencBastien/Poster_WEHC22/wiki/Poster-content)
 
 
 ## References
