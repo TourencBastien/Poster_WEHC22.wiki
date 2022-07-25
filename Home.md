@@ -1,9 +1,8 @@
 # Welcome to the Poster_WEHC22 wiki!
 
-**Work in progress : the latest version is not released yet.**
+## Proposal 
 
-
-## The auction of the Kingdom of God : modelling the 1766 Ecclesiastical Property Reform in the Republic of Venice
+### The auction of the Kingdom of God : modelling the 1766 Ecclesiastical Property Reform in the Republic of Venice
 
 ### 1. Studying the 1766 Ecclesiastical Property Reform
 In the Republic of Venice, the handling of a new issue often required the creation of new magistracies. On April 12th 1766, the Senate voted to establish the _[Deputazione ad Pias Causas](https://github.com/TourencBastien/Poster_WEHC22/wiki/Deputatzione-ad-Pias-Causas)_ to identify and confiscate the property of regular establishments deemed useless in view of their numbers. The _[Aggiunto Sopra Monasteri](https://github.com/TourencBastien/Poster_WEHC22/wiki/Aggiunto-Sopra-Monasteri)_, instituted in September 1768, was responsible for auctioning off the property.
