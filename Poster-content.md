@@ -31,11 +31,13 @@ Therefore, the first step is to explain why this reformation took place by under
 
 Following the establishment of the two aforementioned magistracies, the first decrees obliged the ecclesiasti- cal congregations to communicate the number of members in their establishments and to make an inventory of the property of those concerned. The dispositive set up enabled an inventory to be drown up, sometimes from kitchen equipment to agricultural estates, with surpris- ing continuity. Then the list of goods concerned by the sales was published in the chief town of the territory to which the institution was attached, as well as in Venice. Finally the auction was publicly announced in these same places, and it took place in _Piazza San Marco_.
 
-[Figure 1. Sales over time 1](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_number.pdf)
+![Figure 1. Sales over time 1](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_number.png)
 
-[Figure 2. Sales over time 2](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_density.pdf)
+! [Figure 2. Sales over time 2](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Graphs/date_density.png)
 
-[Figure 3. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/carte_poster2-3.pdf)
+! [Figure 3. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/carte_poster2-3.pdf)
+
+! [Figure 4. Map of suppressed institutions](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/[carte_poster2-3](https://github.com/TourencBastien/Poster_WEHC22/blob/main/Documents/Maps/venise_suppressions.png).pdf)
 
 # Framing the Auctions
 
