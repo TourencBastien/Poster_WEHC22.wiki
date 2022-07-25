@@ -107,7 +107,7 @@ Filiberto <a name="Agostini02">Agostini</a>, _Istituzioni ecclesiastiche e poter
 
 Dino <a name="Bressan06">Bressan</a>, "La Deputazione ad pias causas e la comunità benedettina : soppressioni e vendite (1768-1773)", _Archivio Veneto_, Venice, 2006, pp. 45-62.
 
-Peter <a name="Brown12">Brown</a>, <a _Through the Eye of a Needle. Wealth, the Fall of Rome, and the Making of Christianity in the West 350–550 AD_, Princeton, 2012.
+Peter <a name="Brown12">Brown</a>, _Through the Eye of a Needle. Wealth, the Fall of Rome, and the Making of Christianity in the West 350–550 AD_, Princeton, 2012.
 
 Jean-François <a name="Chauvard05">Chauvard</a>, _La Circulation des biens à Venise. Stratégies patrimoniales et marché immobilier (1600-1750)_, Roma, 2005.
 
